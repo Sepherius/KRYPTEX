@@ -1,0 +1,4 @@
+package com.kryptex.kryptex_backend.controller;
+
+public class AuthController {
+}
