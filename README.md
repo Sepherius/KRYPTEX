@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# KRYPTEX - Simulador Web de Concientizacion en Ciberseguridad
 
 ## Descripcion
@@ -51,3 +52,7 @@ El servidor arranca en: http://localhost:8080
 - [ ] Semana 2 - Capa de datos y entidades JPA
 - [ ] Semana 3 - Logica de negocio y CRUD
 - [ ] Semana 4 - Tablas transaccionales
+=======
+# KRYPTEX
+Simulador web educativo y adaptativo de concientizacion en ciberseguridad. Permite a estudiantes universitarios identificar ataques de phishing mediante simulaciones interactivas con retroalimentacion de IA. Desarrollado con Spring Boot, PostgreSQL y JWT.
+>>>>>>> bd18adda8c33af0c4eb22951de9611a50a5a1488
